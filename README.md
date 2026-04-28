@@ -1,6 +1,5 @@
 # Dad Joke Dashboard
 
----
 
 ## 🚀 Overview
 
