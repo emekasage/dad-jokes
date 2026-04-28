@@ -1,6 +1,5 @@
 # Dad Joke Dashboard
 
----
 
 ## 🚀 Overview
 
@@ -24,15 +23,11 @@ A multi-container application that displays dad jokes from a simple html page us
 - **nginx**: Serves the generated HTML page
 - **shared volume**: Both containers access the same `/html` directory
 
----
-
 ## 🐳 Tech Stack
 - Docker / Docker Compose
 - Nginx (unprivileged)
 - Shared volumes
 - Healthchecks
-
----
 
 ## ⚙️  Features
 - Multi-container architecture
@@ -43,13 +38,13 @@ A multi-container application that displays dad jokes from a simple html page us
 
 ### How To Run It
 
-##### Start both containers
+#### Start both containers
 docker compose up -d
 
-##### View logs
+#### View logs
 docker compose logs -f
 
-#### Check running containers
+### Check running containers
 docker compose ps
 
 Open [http://localhost:8080](http://localhost:8080 "http://localhost:8080") in your browser. Refresh after 30 seconds to see a new joke.
